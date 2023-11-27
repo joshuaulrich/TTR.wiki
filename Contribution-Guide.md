@@ -88,7 +88,7 @@ to handle pre-epoch index values. This avoids performance degradation
 if all index values are after the epoch.
 
 If the index value is less than zero, simply add 1 to offset the
-truncation toward zero. We also need to furthre adjust the potential
+truncation toward zero. We also need to further adjust the potential
 endpoint value if the index is exactly equal to zero.
 
 Fixes #144.
